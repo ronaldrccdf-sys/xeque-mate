@@ -1,0 +1,5 @@
+{
+  "name": "Meeting Co-pilot AI",
+  "description": "Real-time meeting assistant for Google Meet, Zoom, and Teams. Provides live transcription, speaking insights, and a contextual chat assistant.",
+  "requestFramePermissions": ["microphone", "display-capture"]
+}
